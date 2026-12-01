@@ -4,7 +4,7 @@
   <h1>Hi there, I'm Waleed Algantri 👋</h1>
   <h3>💻 Senior Software Engineer & System Architect | 📊 Data Analyst</h3>
   <p>
-    <b>6+ years of experience</b> engineering scalable mobile apps, desktop solutions, robust web platforms, and secure system architectures.
+    <b>6+ years of proven technical experience</b> engineering scalable mobile applications, desktop software, resilient web platforms, and hardened systems architecture.
   </p>
 
   <p>
@@ -16,10 +16,24 @@
 ---
 
 ### 🌟 About Me
-- 🚀 **6+ Years in Software Engineering**: Delivering end-to-end mobile (Flutter/Dart), web, and cross-platform desktop applications.
-- 🛡️ **Cybersecurity & Systems Hardening**: Architecting secure systems, API protection, application security, and reliable infrastructure.
-- 📊 **Google Certified Data Analytics Professional**: Translating complex system metrics and business data into high-impact insights.
-- ⚡ **Core Philosophy**: Clean code, high performance, tight security, and intuitive user experiences.
+- 🚀 **6+ Years in Software Engineering**: Delivering end-to-end mobile (Flutter/Dart), cross-platform desktop, and full-stack web solutions.
+- 🛡️ **Cybersecurity & Systems Hardening**: Architecting secure systems, API protection, DevSecOps pipelines, and server compliance (CIS benchmarks).
+- 📊 **Google Certified Data Analytics Professional**: Transforming raw complex datasets into actionable business intelligence and automated pipelines.
+- ⚡ **Core Philosophy**: Maintainable clean code, rock-solid security, high throughput, and seamless user experiences.
+
+---
+
+### 🚀 Featured Engineering Projects
+
+<div align="center">
+
+| Project | Description | Primary Stack |
+| :--- | :--- | :--- |
+| **[📱 Flutter Enterprise Clean Core](https://github.com/waleedgantri-debug/flutter-clean-core)** | Production-ready enterprise mobile architecture using Clean Architecture, BLoC pattern, encrypted keystore, offline-first sync, and CI/CD pipelines. | `Flutter` `Dart` `BLoC` `AES-256` |
+| **[🛡️ Cybersecurity Hardening Toolkit](https://github.com/waleedgantri-debug/cybersecurity-hardening-toolkit)** | Automated Linux server security baseline and compliance scanner following CIS benchmarks, SSH hardening, kernel parameters, and Python compliance engine. | `Python` `Bash` `Linux` `DevSecOps` |
+| **[📊 Data Analytics Portfolio Hub](https://github.com/waleedgantri-debug/data-analytics-portfolio-hub)** | Enterprise SQL analytics pipelines, cohort retention matrices, exploratory data analysis (EDA) pipelines, and Tableau business dashboards. | `PostgreSQL` `Python` `Tableau` `EDA` |
+
+</div>
 
 ---
 
